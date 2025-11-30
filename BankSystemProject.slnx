@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../BankProject/Business/Business.csproj" Id="4b9a2cba-2892-4695-b033-78a3d20b6825" />
+  <Project Path="../BankProject/DataAccess/DataAccess.csproj" Id="bfc70bf5-7214-4eea-9d0f-e60b9a95785b" />
+  <Project Path="BankSystemProject/BankSystemProject.csproj" Id="e03d33f1-be45-4eb6-bc46-d275d8720617" />
+</Solution>
